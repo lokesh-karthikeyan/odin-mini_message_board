@@ -1,0 +1,15 @@
+<%- include('partials/header.ejs', { title }) %>
+
+<main>
+  <% messages.forEach((message, index) => { %>
+    <section class="card">
+      <div>
+        <h4><%= message?.text %></h4>
+        <p>By <cite><%= message?.user %></cite></p>
+      </div>
+      <a href="/show/<%= index %>">View</a>
+    </section>
+  <% }) %>
+</main>
+
+<%- include('partials/footer.ejs') %>
