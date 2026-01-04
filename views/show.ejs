@@ -1,0 +1,17 @@
+<%- include('partials/header.ejs', { title }) %>
+
+<main>
+  <section class="card">
+    <h2><%= message?.text %></h2>
+    <p>
+      By <cite><%= message?.user %></cite>
+    </p>
+    <p>
+      Added on <em><%= message?.added?.toLocaleString() %></em>
+    </p>
+  </section>
+
+  <a href="/">Back to all messages</a>
+</main>
+
+<%- include('partials/footer.ejs') %>
