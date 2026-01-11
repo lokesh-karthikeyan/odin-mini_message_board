@@ -5,9 +5,9 @@
     <section class="card">
       <div>
         <h4><%= message?.text %></h4>
-        <p>By <cite><%= message?.user %></cite></p>
+        <p>By <cite><%= message?.username %></cite></p>
       </div>
-      <a href="/show/<%= index %>">View</a>
+      <a href="/show/<%= message.id %>">View</a>
     </section>
   <% }) %>
 </main>
